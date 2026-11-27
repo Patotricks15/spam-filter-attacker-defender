@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spam-filter-attacker-defender"
+version = "0.1.0"
+description = "One-round attacker-defender game for SMS spam filtering: word-level evasion and retraining."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Unverified" }
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx", "jupytext", "nbconvert", "nbformat", "ipykernel"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

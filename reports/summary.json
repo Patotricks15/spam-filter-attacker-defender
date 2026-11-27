@@ -1,0 +1,13 @@
+{
+  "config": {
+    "seed": 42,
+    "test_size": 0.3,
+    "max_edits": 10,
+    "beam_width": 5,
+    "n_insert_words": 20,
+    "n_boot": 2000
+  },
+  "n_test_spam": 193,
+  "n_test_ham": 1355,
+  "stop_budget": null
+}
